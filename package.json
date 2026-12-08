@@ -1,0 +1,21 @@
+{
+  "name": "grid-scss",
+  "version": "1.0.0",
+  "description": "",
+  "main": "gulpfile.js",
+  "scripts": {
+  "dev": "concurrently \"npm run sass\" \"vite\"",
+  "build": "gulp build && vite build",
+  "preview": "vite preview",
+  "sass": "gulp",
+  "sass:build": "gulp build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.5",
+    "sass": "^1.99.0",
+    "vite": "^6.4.6"
+  }
+}

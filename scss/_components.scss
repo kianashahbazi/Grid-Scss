@@ -1,0 +1,218 @@
+@mixin card-style {
+  background-color: $card-bg;
+  border: 1px solid #edf0f4;
+  border-radius: $base-border-radius;
+  box-shadow: $base-box-shadow;
+}
+.smudge{
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  align-items: center;
+  grid-gap: 5px;
+  padding-left: 15px;
+  padding-top: 15px;
+  font-size: 25px;
+  font-weight: 600;
+}
+.nav-item {
+  display: grid;
+  grid-template-columns: 20px 1fr 30px;
+  align-items: center;
+  grid-gap: 10px;
+  padding: 0 15px;
+  color: #cfebe9;
+  font-size: 16px;
+  &:hover {
+    background-color: $sidebar-active;
+    color: #fff;
+  }
+  .badge {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    background-color: $secondary;
+    color: rgb(9, 122, 153);
+    border-radius: 50%;
+    font-size: 14px;
+  }
+}
+.search {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  align-items: center;
+  grid-gap: 15px;
+  padding-left: 30px;
+  color: gray;
+  font-size: 20px;
+}
+.profile {
+  display: grid;
+  grid-template-columns: 100px 1fr 20px;
+  align-items: center;
+  grid-gap: 20px;
+  padding: 0 30px 0 30px;
+  border-left: 1px solid $border-color;
+
+  .profile-text {
+    display: grid;
+    grid-gap: 5px;
+
+    b{
+      font-size: 15px;
+      font-weight: 600;
+    }
+    span {
+      color: $muted-color;
+      font-size: 13px;
+    }
+  }
+  .down-key {
+    padding-left: 20px;
+    color: gray;
+    font-size: 30px;
+  }
+}
+.card {
+  @include card-style;
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  align-items: center;
+  grid-gap: 15px;
+  padding: 20px 30px;
+
+  .icon {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 25px;
+  }
+
+  .info {
+    display: grid;
+    grid-gap: 5px;
+
+    span {
+      color: $muted-color;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    b {
+      color: $text-color;
+      font-size: 30px;
+      line-height: 30px;
+    }
+  }
+}
+.article {
+  @include card-style;
+  padding: 30px;
+
+  h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 600;
+  }
+}
+.recent-entries {
+  height: 500px;
+}
+
+.list{
+  display: grid;
+}
+
+.subtitle1 {
+  display: grid;
+  grid-template-columns: 1fr 110px 120px;
+  align-items: center;
+  grid-gap: 10px;
+  height: 50px;
+  border-bottom: 1px solid $border-color;
+  color: gray;
+
+  a {
+    color: $primary;
+    font-size: 14px;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  span {
+    text-align: right;
+    white-space: nowrap;
+    font-size: 14px;
+  }
+}
+.craft-news {
+  height: 350px;
+}
+
+.subtitle2 {
+  display: grid;
+  grid-template-columns: 1fr 100px;
+  align-items: center;
+  grid-gap: 10px;
+  height: 50px;
+  border-bottom: 1px solid $border-color;
+  color: gray;
+
+  a {
+    color: $primary;
+    font-size: 14px;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  span {
+    text-align: right;
+    white-space: nowrap;
+    font-size: 14px;
+  }
+}
+.card1 {
+  @include card-style;
+
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  align-items: center;
+  grid-gap: 15px;
+  height: 120px;
+  padding: 20px 30px;
+
+  .icon{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: #fff;
+    color: #6f94bd;
+    font-size: 25px;
+  }
+
+  .info{
+    display: grid;
+    grid-gap: 5px;
+
+    span{
+      color: $muted-color;
+      font-size: 15px;
+    }
+
+    b{
+      font-size: 20px;
+      line-height: 25px;
+    }
+  }
+}
